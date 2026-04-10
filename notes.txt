@@ -1,1 +1,2 @@
 Git is a version control system used to track changes in code.
+Git helps developers collaborate and manage code history.
